@@ -1,0 +1,125 @@
+(base) PS C:\Users\Lenovo\OneDrive\Desktop\Data_Processing> & 'C:\msys64\ucrt64\bin\python.exe' 'c:\Users\Lenovo\OneDrive\Desktop\Data_Processing\process_users.py'
+Processing testcase 1:- 
+
+Currently Processing ID: 102
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 102 to Node A.
+Finished processing 102 user.
+========================================
+Currently Processing ID: 105
+Processing Odd ID
+Establishing secure connection to ML Node B...
+Validating user metrics...
+Saving user ID 105 to Node B.
+Finished processing 105 user.
+========================================
+Currently Processing ID: N/A
+Invalid ID format, IDs should be Numbers
+Invalid user_ID, Skipped
+
+Currently Processing ID: 108
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 108 to Node A.
+Finished processing 108 user.
+========================================
+Currently Processing ID: STOP
+Oops! Terminate Looping
+
+Processing testcase 2:- 
+
+Currently Processing ID: 84920
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 84920 to Node A.
+Finished processing 84920 user.
+========================================
+Currently Processing ID: 84921
+Processing Odd ID
+Establishing secure connection to ML Node B...
+Validating user metrics...
+Saving user ID 84921 to Node B.
+Finished processing 84921 user.
+========================================
+Currently Processing ID: 84925
+Processing Odd ID
+Establishing secure connection to ML Node B...
+Validating user metrics...
+Saving user ID 84925 to Node B.
+Finished processing 84925 user.
+========================================
+Currently Processing ID: N/A
+Invalid ID format, IDs should be Numbers
+Invalid user_ID, Skipped
+
+Currently Processing ID: 84930
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 84930 to Node A.
+Finished processing 84930 user.
+========================================
+Currently Processing ID: 84933
+Processing Odd ID
+Establishing secure connection to ML Node B...
+Validating user metrics...
+Saving user ID 84933 to Node B.
+Finished processing 84933 user.
+========================================
+Currently Processing ID: NULL
+Invalid ID format, IDs should be Numbers
+Invalid user_ID, Skipped
+
+Currently Processing ID: 84942
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 84942 to Node A.
+Finished processing 84942 user.
+========================================
+Currently Processing ID: 84944
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 84944 to Node A.
+Finished processing 84944 user.
+========================================
+Currently Processing ID: 84951
+Processing Odd ID
+Establishing secure connection to ML Node B...
+Validating user metrics...
+Saving user ID 84951 to Node B.
+Finished processing 84951 user.
+========================================
+Currently Processing ID: 84960
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 84960 to Node A.
+Finished processing 84960 user.
+========================================
+Currently Processing ID: 84963
+Processing Odd ID
+Establishing secure connection to ML Node B...
+Validating user metrics...
+Saving user ID 84963 to Node B.
+Finished processing 84963 user.
+========================================
+Currently Processing ID: ERROR_READ
+Invalid ID format, IDs should be Numbers
+Invalid user_ID, Skipped
+
+Currently Processing ID: 84972
+Processing Even ID
+Establishing secure connection to ML Node A...
+Validating user metrics...
+Saving user ID 84972 to Node A.
+Finished processing 84972 user.
+========================================
+Currently Processing ID: STOP
+Oops! Terminate Looping
+(base) PS C:\Users\Lenovo\OneDrive\Desktop\Data_Processing> 
